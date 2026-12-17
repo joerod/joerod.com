@@ -594,7 +594,7 @@ function ensureChristmasCountdown() {
     value.className = 'countdown-value';
     panel.appendChild(label);
     panel.appendChild(value);
-    document.body.appendChild(panel);
+    document.querySelector('main').prepend(panel);
   }
 
   const valueEl = document.getElementById('xmas-countdown-value');

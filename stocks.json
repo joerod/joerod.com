@@ -1,30 +1,36 @@
 {
   "ok": true,
-  "updatedAt": "2026-10-08T19:12:13.972Z",
+  "updatedAt": "2026-12-17T03:25:38.960Z",
   "rows": [
     {
       "name": "Apple",
       "symbol": "AAPL",
-      "price": 341.085,
-      "changePercent": 1.31
+      "price": 328.61,
+      "changePercent": 0.62
     },
     {
       "name": "Amazon",
       "symbol": "AMZN",
-      "price": 254.67,
-      "changePercent": -2.02
+      "price": 251.6,
+      "changePercent": 0.52
     },
     {
       "name": "Tesla",
       "symbol": "TSLA",
-      "price": 372.06,
-      "changePercent": -1.52
+      "price": 369.04,
+      "changePercent": 1.51
     },
     {
       "name": "Microsoft",
       "symbol": "MSFT",
-      "price": 521.17,
-      "changePercent": -1.62
+      "price": 427.9,
+      "changePercent": 1.33
+    },
+    {
+      "name": "Anthropic",
+      "symbol": "ANT",
+      "price": 133.73,
+      "changePercent": 1.77
     }
   ]
 }

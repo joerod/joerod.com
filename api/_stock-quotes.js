@@ -2,7 +2,8 @@ const SYMBOLS = [
   { symbol: "AAPL", name: "Apple" },
   { symbol: "AMZN", name: "Amazon" },
   { symbol: "TSLA", name: "Tesla" },
-  { symbol: "MSFT", name: "Microsoft" }
+  { symbol: "MSFT", name: "Microsoft" },
+  { symbol: "ANT", name: "Anthropic" }
 ];
 
 function parseQuoteValue(value) {

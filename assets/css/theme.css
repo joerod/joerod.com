@@ -413,12 +413,13 @@ html.theme-christmas .weather-widget {
   overflow: hidden;
 }
 
-/* Christmas countdown (upper left) */
+/* Christmas countdown centered above the video */
 html.theme-christmas .xmas-countdown {
-  position: fixed;
-  top: 108px;
-  left: 16px;
-  z-index: 1200;
+  position: relative;
+  width: fit-content;
+  max-width: calc(100% - 32px);
+  margin: 0 auto 18px;
+  box-sizing: border-box;
   background:
     linear-gradient(135deg, rgba(254, 243, 199, 0.96), rgba(255, 255, 255, 0.96)) padding-box,
     linear-gradient(
@@ -443,13 +444,10 @@ html.theme-christmas .xmas-countdown {
 
 @media (max-width: 768px) {
   html.theme-christmas .xmas-countdown {
-    top: 88px;
-    left: 50%;
-    right: auto;
-    transform: translateX(-50%);
+    transform: none;
     width: calc(100% - 32px);
     max-width: 320px;
-    margin: 0 auto;
+    margin: 0 auto 18px;
   }
 
   /* Give Christmas video lights breathing room on mobile */
@@ -461,13 +459,13 @@ html.theme-christmas .xmas-countdown {
 
   /* Push the weather/menu down so the countdown never overlaps it; add curved corners */
   html.theme-christmas .weather-widget {
-    margin-top: 120px;
+    margin-top: 0;
     border-radius: 16px;
   }
 }
 @media (max-width: 768px) and (orientation: landscape) {
   html.theme-christmas .xmas-countdown {
-    top: 86px;
+    margin-bottom: 18px;
   }
   html.theme-christmas .weather-widget {
     width: 220px;
