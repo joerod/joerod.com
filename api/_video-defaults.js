@@ -12,6 +12,7 @@ const DEFAULT_BY_CATEGORY = {
     { id: "OI8SN_Rl518" }
   ],
   xmas: [
+    { id: "4HtSLF4vlrk" },
     { id: "rgEP1niScLc" }, { id: "S7OWoc-j8qQ" }, { id: "hZ9q3PtiYu8" },
     { id: "E3RQVcNUcTA" }, { id: "GPG3zSgm_Qo" }, { id: "tR_Z1LUDQuQ" },
     { id: "kSkyv8EUEsU" }, { id: "uIsgSQvsRj8" }, { id: "e-r8hvTFVb8" },

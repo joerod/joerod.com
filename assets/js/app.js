@@ -1294,6 +1294,7 @@ async function refreshScoresOnly() {
 // ---------- VIDEO PICKER ----------
 var custom_by_category = null;
 var xmas_videos = [
+  { id: '4HtSLF4vlrk' },
   { id: 'rgEP1niScLc' },
   { id: 'S7OWoc-j8qQ' },
   { id: 'hZ9q3PtiYu8' },
